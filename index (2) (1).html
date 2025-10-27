@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hive Strength — Hive Base Program</title>
+  <meta name="description" content="Programme gratuit 8 semaines — Squat, Bench, Deadlift. Rejoins Hive Strength.">
+  <style>
+    :root{
+      --bg:#0f0f10;
+      --card:#121214;
+      --accent:#cfa300; /* doré */
+      --muted:#bdbdbd;
+      --white:#ffffff;
+      --maxw:980px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg),#0b0b0c);
+      color:var(--white);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{
+      max-width:var(--maxw);
+      margin:32px auto;
+      padding:24px;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+    .logo{
+      width:120px;
+      height:120px;
+      flex:0 0 120px;
+      background:transparent;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .brand{
+      display:flex;
+      flex-direction:column;
+    }
+    h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing:1px;
+    }
+    .tag{
+      color:var(--muted);
+      margin-top:6px;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    .hero{
+      margin-top:22px;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:start;
+    }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+    }
+
+    .lead{
+      font-size:16px;
+      color:var(--muted);
+      margin:0 0 18px 0;
+    }
+
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:#0b0b0b;
+      padding:12px 18px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      letter-spacing:0.6px;
+    }
+
+    .secondary{
+      display:inline-block;
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:12px;
+      font-weight:600;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+      margin-top:10px;
+    }
+    .feature{
+      background:rgba(255,255,255,0.02);
+      border-radius:8px;
+      padding:10px;
+      font-size:14px;
+      color:var(--muted);
+    }
+
+    .side{
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      align-items:stretch;
+    }
+
+    .small{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:28px;
+      padding:18px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .links a { color:var(--muted); text-decoration:none; margin-right:10px; }
+    .social{
+      display:flex;
+      gap:8px;
+      margin-top:6px;
+    }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{ grid-template-columns: 1fr; }
+      .logo{ width:96px;height:96px; flex:0 0 96px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- Remplace le chemin ci-dessous si nécessaire -->
+        <img src="LOGO FINAL_LOGO TYPO NOIRE.png" alt="Hive Strength logo" style="max-width:100%;height:auto;">
+      </div>
+      <div class="brand">
+        <h1>HIVE STRENGTH</h1>
+        <div class="tag">Train Smart. Lift Heavy. — Programme gratuit Hive Base</div>
+      </div>
+    </header>
+
+    <main class="hero" role="main">
+      <section class="card">
+        <p class="lead">
+          Le <strong>Hive Base Program</strong> est un programme gratuit de 8 semaines pour poser des bases solides
+          sur le <em>Squat • Bench • Deadlift</em>. RPE, échauffement, variations et progression claire.
+        </p>
+
+        <a class="btn" id="cta-form" href="https://forms.gle/YOUR_GOOGLE_FORM_LINK" target="_blank" rel="noopener">
+          Obtenir le programme (gratuit)
+        </a>
+        <a class="secondary" href="https://docs.google.com/spreadsheets/d/1jdNHHfwt9xcQX8ieAnfXIOFeX9q6s9unamM_Pbi-FPY/edit?usp=drivesdk" target="_blank" rel="noopener">Voir le Drive</a>
+
+        <div class="features" style="margin-top:18px;">
+          <div class="feature"><strong>8 semaines</strong> de structure progressive</div>
+          <div class="feature"><strong>RPE & tempo</strong> expliqués simplement</div>
+          <div class="feature"><strong>Vidéos</strong> explicatives & échauffements</div>
+          <div class="feature"><strong>Accès</strong> à la communauté Hive (Discord)</div>
+        </div>
+
+        <h3 style="margin-top:18px">Comment ça marche</h3>
+        <ol style="color:var(--muted); padding-left:18px; margin-top:8px;">
+          <li>Tu cliques sur <em>Obtenir le programme</em></li>
+          <li>Tu remplis le formulaire (nom, e-mail, niveau)</li>
+          <li>Tu reçois le lien direct et la playlist</li>
+        </ol>
+
+        <p class="small" style="margin-top:14px;">
+          Astuce : taggue @hivestrength dans tes stories pour qu’on partage ta progression.
+        </p>
+      </section>
+
+      <aside class="card side">
+        <div>
+          <strong>Accès rapide</strong>
+          <div class="small" style="margin-top:8px">
+            Email : <a style="color:var(--accent); text-decoration:none" href="mailto:hiveestrength@gmail.com">hiveestrength@gmail.com</a><br>
+            Drive : <a style="color:var(--accent); text-decoration:none" href="https://docs.google.com/spreadsheets/d/1jdNHHfwt9xcQX8ieAnfXIOFeX9q6s9unamM_Pbi-FPY/edit?usp=drivesdk" target="_blank">Hive Base Drive</a>
+          </div>
+        </div>
+
+        <div>
+          <strong>Vidéos recommandées</strong>
+          <div class="small" style="margin-top:8px">- Comment lire ton programme<br>- Comment utiliser les RPE<br>- Routine d’échauffement</div>
+        </div>
+
+        <div>
+          <strong>Pourquoi Hive ?</strong>
+          <div class="small" style="margin-top:8px">Pédagogie, progression mesurable et communauté. On évite le bullshit, on bosse propre.</div>
+        </div>
+
+        <div style="margin-top:8px">
+          <a class="btn" style="display:block; text-align:center" href="https://docs.google.com/spreadsheets/d/1jdNHHfwt9xcQX8ieAnfXIOFeX9q6s9unamM_Pbi-FPY/edit?usp=drivesdk" target="_blank">Accéder au Drive</a>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© Hive Strength — Train Smart. Lift Heavy.</div>
+      <div class="links" style="margin-top:8px">
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a> ·
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a> ·
+        <a href="#" target="_blank">Discord</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Replace link placeholder quickly from a single point if needed
+    (function(){
+      const FORM_LINK = "https://docs.google.com/spreadsheets/d/1jdNHHfwt9xcQX8ieAnfXIOFeX9q6s9unamM_Pbi-FPY/edit?usp=sharing"; // <-- remplace par ton lien Google Form
+      document.getElementById('cta-form').href = FORM_LINK;
+    })();
+  </script>
+</body>
+</html>
